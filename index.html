@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Islamski Kviz</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0f3d3e" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+</head>
+<body>
+  <div class="quiz-container">
+    <div class="header">
+      <h1>Islamski Kviz</h1>
+      <p class="subtitle">Provjeri svoje znanje</p>
+    </div>
+
+    <div id="start-screen" class="screen">
+      <p>Dobrodošli! Kviz sadrži 10 pitanja iz oblasti islama, Kur'ana i islamske historije.</p>
+      <button id="start-btn" class="btn primary-btn">Započni kviz</button>
+    </div>
+
+    <div id="quiz-screen" class="screen hidden">
+      <div class="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+      <div class="info-row">
+        <span id="question-counter">Pitanje 1 / 10</span>
+        <span id="score-display">Bodovi: 0</span>
+      </div>
+      <h2 id="question-text">Pitanje će se pojaviti ovdje</h2>
+      <div id="options-container" class="options-grid"></div>
+      <button id="next-btn" class="btn secondary-btn hidden">Sljedeće pitanje</button>
+    </div>
+
+    <div id="result-screen" class="screen hidden">
+      <h2>Kviz je završen!</h2>
+      <div class="final-score">
+        <span id="final-score-text">0 / 10</span>
+      </div>
+      <p id="result-message"></p>
+      <button id="restart-btn" class="btn primary-btn">Igraj ponovo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
