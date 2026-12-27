@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f3d3e, #1a5f5f);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #1e293b;
+}
+
+.quiz-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  padding: 30px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 15px;
+}
+
+.header h1 {
+  color: #0f3d3e;
+  font-size: 28px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.screen {
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #d4a373;
+  transition: width 0.3s ease;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: bold;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+#question-text {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #0f172a;
+  line-height: 1.4;
+}
+
+.options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  padding: 14px 16px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #0f3d3e;
+  background: #f1f5f9;
+}
+
+.option-btn.correct {
+  background: #dcfce7;
+  border-color: #16a34a;
+  color: #166534;
+  font-weight: bold;
+}
+
+.option-btn.wrong {
+  background: #fee2e2;
+  border-color: #dc2626;
+  color: #991b1b;
+}
+
+.option-btn:disabled {
+  cursor: default;
+}
+
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.primary-btn {
+  background: #0f3d3e;
+  color: #ffffff;
+  margin-top: 20px;
+}
+
+.primary-btn:hover {
+  background: #145354;
+}
+
+.secondary-btn {
+  background: #d4a373;
+  color: #ffffff;
+  width: 100%;
+}
+
+.secondary-btn:hover {
+  background: #c28e5c;
+}
+
+.final-score {
+  font-size: 42px;
+  font-weight: bold;
+  color: #0f3d3e;
+  margin: 20px 0;
+}
+
+#result-message {
+  font-size: 18px;
+  color: #334155;
+  margin-bottom: 10px;
+}
